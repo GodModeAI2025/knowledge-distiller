@@ -182,4 +182,4 @@ or unsafe provenance is an error.
 
 ## License
 
-MIT
+Private research and training project. Original contributions are available under the [MIT License](LICENSE).
